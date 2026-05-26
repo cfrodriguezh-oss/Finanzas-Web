@@ -1,0 +1,25 @@
+# Entorno virtual
+.venv/
+
+# Datos personales (¡no subir a GitHub!)
+data/*.db
+data/*.csv
+data/*.json
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
